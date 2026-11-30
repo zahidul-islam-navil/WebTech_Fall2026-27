@@ -1,7 +1,7 @@
 <?php
 // require "";
-// require_once "";
-include "../../Controller/RegistrationController.php";
+
+include "../../Controller/RegistrationController.php"
 ?>
 <!DOCTYPE html>
 <html lang="en-US">
