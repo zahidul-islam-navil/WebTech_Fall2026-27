@@ -35,6 +35,16 @@ function validateEmail($Email) {
     return "";
 }
 
+// function validateEmail($Email) {
+//     if ($Email == "") {
+//         return "Enter your Email";
+//     }
+//     if (!filter_var($Email, FILTER_VALIDATE_EMAIL)) {
+//         return "Enter a valid email address (e.g. name@example.com)";
+//     }
+//     return "";
+// }
+
 function validateDOB($DOB) {
     $pattern = "/^\d{4}-\d{2}-\d{2}$/";
     if ($DOB == "") {
