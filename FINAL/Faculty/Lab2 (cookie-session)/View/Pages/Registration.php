@@ -1,7 +1,5 @@
 <?php
-// require "";
-
-include "../../Controller/RegistrationController.php"
+include "../../Controller/RegistrationController.php";
 ?>
 <!DOCTYPE html>
 <html lang="en-US">
@@ -48,5 +46,11 @@ include "../../Controller/RegistrationController.php"
 
             <input type="submit" id="submit" value="Register">
         </form>
+
+        <p> 
+            Aready have an account <a href="Login.php"> Login </a>
+        </p>
+
+
     </body>
 </html>

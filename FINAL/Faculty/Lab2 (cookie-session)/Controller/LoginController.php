@@ -1,5 +1,5 @@
 <?php 
-
+session_start();
 function validateUserName($UserName)
 {
     if($UserName == "")
@@ -36,18 +36,44 @@ $Password = "";
 $UserNameError = "";
 $PasswordError = "";
 
+
+$Message = "";
+$Remember = false;
+
+//check that rememeber selected or not
+if(isset($_COOKIE["remember_user"]))
+{
+    $UserName = $_COOKIE["remember_user"];
+    $Remember = true;
+   
+}
+
+
 if(($_SERVER["REQUEST_METHOD"] ?? "") == "POST")
     {
         
         $UserName = trim($_POST["username"] ?? "");
         $Password = $_POST["password"] ?? "";
+        $Remember = isset($_POST["remember"]);
         $UserNameError = validateUserName($UserName);
         $PasswordError = validatePassword($Password);
 
         if($UserNameError == "" && $PasswordError == "")
             {
-                header("Location: Dashboard.php");
-                exit();
+                //header("Location: Dashboard.php");
+                //exit();
+                $_SESSION["loged_in"] = true;
+                $_SESSION["username"] = $UserName;
+                $Message = "Loged In Succcess";
+
+                if($Remember)
+                    {
+                        setcookie("remember_user", $UserName, time() + 86400, "/");
+                    }
+                else{
+                    setcookie("remember_user", "", time() - 86400, "/");
+                }
+
             }
     }
 ?>

@@ -22,9 +22,19 @@ include "../../Controller/LoginController.php";
             <span class="error">
                 <?php echo $PasswordError ?>
             </span>
+
+            <p>
+                <input type="checkbox"" name="remember" id="remember"
+                <?php if($Remember) echo "Checked"?>> Rememember Me
+            </p>
+
             
             <input type="submit" id="submit" value="LogIn">
 
         </form>
+
+        <p> <?php echo $Message ?> </p>
+        <p> Don't Have any account <a href="Registration.php"> Register </a></p>
+
     </body>
 </html>
