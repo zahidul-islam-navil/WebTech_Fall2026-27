@@ -1,0 +1,21 @@
+/* All pages link to this stylesheet using ../Design/Design.css. */
+* { box-sizing: border-box }
+body { margin: 0; color: #182b36; background: #f4f6f3; font: 16px/1.55 system-ui, sans-serif }
+main { max-width: 50rem; margin: auto; padding: 2rem 1rem }
+h1, h2 { line-height: 1.2; letter-spacing: -.03em; margin: .3rem 0 1rem }
+small { color: #096558; font-weight: 700; letter-spacing: .08em }
+section { background: white; border: 1px solid #d3ded9; border-radius: 12px; padding: 1.4rem; margin: 1rem 0 }
+a, summary { color: #096558; font-weight: 600; cursor: pointer }
+label { display: block; margin: .65rem 0 }
+input:not([type=checkbox]) { width: 100%; padding: .55rem; font: inherit; border: 1px solid #879c98; border-radius: 5px }
+button { background: #096558; color: white; padding: .58rem 1rem; border: 0; border-radius: 6px; cursor: pointer; font: inherit }
+.danger { background: #95312c }
+details { border-top: 1px solid #d3ded9; margin-top: 1rem; padding-top: 1rem }
+pre, code { font-family: Consolas, monospace; overflow-wrap: anywhere; white-space: pre-wrap }
+pre, [role=status] { padding: .9rem; background: #e7f2ed; border-left: 3px solid #096558 }
+.error { display: block; color: #983523; font-size: .92rem }
+nav { display: flex; flex-wrap: wrap; gap: 1.2rem }
+input:focus-visible, button:focus-visible, a:focus-visible, summary:focus-visible {
+    outline: 3px solid #d88722;
+    outline-offset: 2px;
+}
